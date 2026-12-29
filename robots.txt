@@ -4,6 +4,7 @@ Allow: /
 Disallow: /leads/
 Disallow: /versao-anterior/
 Disallow: /versao-original/
+Disallow: /versao-nova-v2/
 
 User-agent: Googlebot
 Allow: /
