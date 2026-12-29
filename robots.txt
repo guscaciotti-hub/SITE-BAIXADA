@@ -2,6 +2,8 @@
 User-agent: *
 Allow: /
 Disallow: /leads/
+Disallow: /versao-anterior/
+Disallow: /versao-original/
 
 User-agent: Googlebot
 Allow: /
